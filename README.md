@@ -1,12 +1,6 @@
 # Incident Response Bot
 
-Slack/PagerDuty incident response bot with automated runbooks.
-
-## Features
-- Incident creation from Slack commands
-- Automated runbook execution
-- PagerDuty escalation integration
-- Post-incident report generation
+Slack/PagerDuty incident response bot with automated runbooks and post-incident reports.
 
 ## Commands
 ```
@@ -15,5 +9,10 @@ Slack/PagerDuty incident response bot with automated runbooks.
 /incident resolve INC-001
 ```
 
-## License
-MIT
+## Features
+- Automated runbook execution
+- PagerDuty escalation integration
+- Timeline reconstruction
+- Post-incident report generation
+
+## License: MIT
